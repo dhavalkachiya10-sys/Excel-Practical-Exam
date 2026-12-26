@@ -42,25 +42,7 @@ This project is designed to:
 - Build pivot tables, pivot charts and slicers on the Excel Data Model
 - Use structured table references with `SUM`, `AVERAGE`, `COUNT`, `INDEX`, `MATCH`, `MODE` and `VLOOKUP`
 - Create calculated columns that classify each order (Customer Value, Profit Analysis)
-- Present sales, profit, quantity and discount in one clear, consistent design
-
----
-
-## 🖼️ Project Preview
-
-<div align="center">
-
-### 📌 Dashboard
-![Superstore Sales Analysis Dashboard](Dashboard.png)
-
-### 🗃️ Pivot Tables
-![Pivot Tables](Pivot_Tables.png)
-
-### 🔍 Formulas
-![Formulas](Formulas.png)
-
-</div>
-
+- Present sales, profit, quantity and discount in one clear, consistent
 ---
 
 ## 🎯 Problem Statement
