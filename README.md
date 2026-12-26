@@ -182,9 +182,6 @@ Raw Superstore Data (9,993 order lines)
 ## 📊 Part B — Dashboard, Pivot Tables & Formulas
 
 ### 📌 4. Dashboard
-
-![Superstore Sales Analysis Dashboard](Dashboard.png)
-
 **KPI cards (formulas use the table `Sample___Superstore`):**
 
 | KPI | Value | Formula |
@@ -211,8 +208,6 @@ Raw Superstore Data (9,993 order lines)
 ---
 
 ### 🗃️ 5. Pivot Tables
-
-![Pivot Tables](Pivot_Tables.png)
 
 | Pivot Table | Rows | Values | Feeds Chart |
 |-------------|------|--------|-------------|
@@ -252,8 +247,6 @@ Raw Superstore Data (9,993 order lines)
 ---
 
 ### 🔍 6. Formulas Sheet
-
-![Formulas](Formulas.png)
 
 | Function | Input | Output | Formula |
 |----------|-------|--------|---------|
